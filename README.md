@@ -42,7 +42,7 @@ Serverda:
 cd ~/samdpi_sifat_bot
 ./deploy.sh
 ```
-Skript uv va Python'ni o'rnatadi, `.env` da yetishmagan qiymatlarni so'raydi va botni `sifatbot` systemd xizmati sifatida ishga tushiradi. Yangilashda ham shu ikki qadamni takrorlang.
+Skript uv va Python'ni o'rnatadi, sozlamalarni `.env` dan oladi (bo'lmasa, shablonini yaratib to'xtaydi) va botni `sifatbot` systemd xizmati sifatida ishga tushiradi. Yangilashda ham shu ikki qadamni takrorlang.
 
 Loglar: `sudo journalctl -u sifatbot -f`
 
